@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#090A0F"/>
+      <stop offset="28%" stop-color="#141229"/>
+      <stop offset="60%" stop-color="#292056"/>
+      <stop offset="86%" stop-color="#3E2E7A"/>
+      <stop offset="100%" stop-color="#4B3894"/>
+    </linearGradient>
+
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+
+    <style>
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.15; } }
+      @keyframes blink-fast { 0%, 45% { opacity: 1; } 46%, 100% { opacity: 0.1; } }
+      @keyframes twinkle { 0%, 100% { opacity: 0.2; } 50% { opacity: 1; } }
+      @keyframes cursor { 0%, 50% { opacity: 1; } 51%, 100% { opacity: 0; } }
+      .b1 { animation: blink 1.4s steps(1, end) infinite; }
+      .b2 { animation: blink 1.4s steps(1, end) infinite 0.45s; }
+      .b3 { animation: blink 1.4s steps(1, end) infinite 0.9s; }
+      .bf { animation: blink-fast 0.8s steps(1, end) infinite; }
+      .tw1 { animation: twinkle 2.6s steps(2, end) infinite; }
+      .tw2 { animation: twinkle 3.4s steps(2, end) infinite 0.9s; }
+      .tw3 { animation: twinkle 2.1s steps(2, end) infinite 0.4s; }
+      .cur { animation: cursor 1s steps(1, end) infinite; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="520" fill="url(#sky)"/>
+  <rect width="1200" height="520" fill="url(#grid)"/>
+
+  <g fill="#E6E6FA">
+    <rect class="tw1" x="70" y="146" width="3" height="3"/>
+    <rect class="tw2" x="150" y="188" width="3" height="3"/>
+    <rect class="tw3" x="230" y="158" width="3" height="3"/>
+    <rect class="tw1" x="310" y="222" width="3" height="3"/>
+    <rect class="tw2" x="410" y="176" width="3" height="3"/>
+    <rect class="tw3" x="510" y="242" width="3" height="3"/>
+    <rect class="tw1" x="610" y="162" width="3" height="3"/>
+    <rect class="tw2" x="710" y="204" width="3" height="3"/>
+    <rect class="tw3" x="790" y="172" width="3" height="3"/>
+    <rect class="tw1" x="890" y="236" width="3" height="3"/>
+    <rect class="tw2" x="980" y="156" width="3" height="3"/>
+    <rect class="tw3" x="1080" y="196" width="3" height="3"/>
+    <rect class="tw1" x="1140" y="164" width="3" height="3"/>
+    <rect class="tw2" x="120" y="286" width="3" height="3"/>
+    <rect class="tw3" x="680" y="292" width="3" height="3"/>
+    <rect class="tw1" x="960" y="284" width="3" height="3"/>
+  </g>
+
+  <g fill="#9370DB">
+    <rect class="tw2" x="270" y="132" width="3" height="3"/>
+    <rect class="tw1" x="560" y="148" width="3" height="3"/>
+    <rect class="tw3" x="840" y="142" width="3" height="3"/>
+    <rect class="tw2" x="1040" y="250" width="3" height="3"/>
+  </g>
+
+  <g fill="#9370DB">
+    <rect x="620" y="188" width="12" height="3"/>
+    <rect x="634" y="185" width="12" height="3"/>
+    <rect x="648" y="182" width="12" height="3"/>
+    <rect class="bf" x="662" y="179" width="6" height="6"/>
+  </g>
+
+  <rect x="16" y="16" width="1168" height="488" fill="none" stroke="#2C2652" stroke-width="2"/>
+  <g fill="#9370DB">
+    <rect x="16" y="16" width="16" height="3"/>
+    <rect x="16" y="16" width="3" height="16"/>
+    <rect x="1168" y="16" width="16" height="3"/>
+    <rect x="1181" y="16" width="3" height="16"/>
+    <rect x="16" y="501" width="16" height="3"/>
+    <rect x="16" y="485" width="3" height="16"/>
+    <rect x="1168" y="501" width="16" height="3"/>
+    <rect x="1181" y="485" width="3" height="16"/>
+  </g>
+
+  <text x="36" y="44" fill="#E6E6FA" font-family="Consolas, 'Courier New', monospace" font-size="14" letter-spacing="2">COMMUNITY // SS14</text>
+  <rect class="b1" x="260" y="34" width="7" height="7" fill="#9370DB"/>
+  <rect class="b2" x="276" y="34" width="7" height="7" fill="#9370DB"/>
+  <rect class="b3" x="292" y="34" width="7" height="7" fill="#9370DB"/>
+  <text x="800" y="44" fill="#B8B5D6" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="1.5">C# LEVEL: 0.2</text>
+
+  <text x="36" y="98" fill="#F0EEFF" font-family="Consolas, 'Courier New', monospace" font-size="36" font-weight="bold" letter-spacing="6">SS14 // C# R&amp;D</text>
+  <text x="38" y="126" fill="#B59CFF" font-family="Consolas, 'Courier New', monospace" font-size="14" letter-spacing="2">&gt; BEGINNER · LEARNING C# &amp; .NET</text>
+  <rect class="cur" x="386" y="112" width="10" height="16" fill="#9370DB"/>
+
+  <rect x="36" y="372" width="356" height="100" fill="#121320" fill-opacity="0.88" stroke="#322B5C" stroke-width="2"/>
+  <rect x="36" y="372" width="356" height="4" fill="#9370DB"/>
+  <text x="52" y="400" fill="#B59CFF" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="2">C#_LEVEL</text>
+  <text x="52" y="432" fill="#F0EEFF" font-family="Consolas, 'Courier New', monospace" font-size="20" font-weight="bold" letter-spacing="1">0.2</text>
+  <rect x="52" y="448" width="28" height="8" fill="#9370DB"/>
+  <rect class="b1" x="86" y="448" width="28" height="8" fill="#272247"/>
+  <rect x="120" y="448" width="28" height="8" fill="#272247"/>
+  <rect x="154" y="448" width="28" height="8" fill="#272247"/>
+
+  <rect x="422" y="372" width="356" height="100" fill="#121320" fill-opacity="0.88" stroke="#322B5C" stroke-width="2"/>
+  <rect x="422" y="372" width="356" height="4" fill="#9370DB"/>
+  <text x="438" y="400" fill="#B59CFF" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="2">SS14</text>
+  <text x="438" y="432" fill="#F0EEFF" font-family="Consolas, 'Courier New', monospace" font-size="20" font-weight="bold" letter-spacing="1">CONTRIBUTOR</text>
+  <rect class="b1" x="438" y="448" width="18" height="8" fill="#9370DB"/>
+  <rect class="b2" x="462" y="448" width="18" height="8" fill="#9370DB"/>
+  <rect class="b3" x="486" y="448" width="18" height="8" fill="#9370DB"/>
+
+  <rect x="808" y="372" width="356" height="100" fill="#121320" fill-opacity="0.88" stroke="#322B5C" stroke-width="2"/>
+  <rect x="808" y="372" width="356" height="4" fill="#7A6BB0"/>
+  <text x="824" y="400" fill="#A996E0" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="2">R&amp;D</text>
+  <text x="824" y="432" fill="#F0EEFF" font-family="Consolas, 'Courier New', monospace" font-size="19" font-weight="bold" letter-spacing="1">STUPID R&amp;D = TRUE</text>
+  <rect class="cur" x="1082" y="418" width="10" height="16" fill="#7A6BB0"/>
+
+  <text x="36" y="492" fill="#9370DB" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="2">x x x</text>
+  <text x="840" y="492" fill="#B8B5D6" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="1.5">SS14 CONTRIBUTOR // C# &amp; .NET</text>
+</svg>
