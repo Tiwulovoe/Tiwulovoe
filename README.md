@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/issues-search/space-wizards/space-station-14?query=is%3Apr%20author%3ATiwulovoe&label=ALL%20PRs&style=for-the-badge&labelColor=121320&color=9370DB&logo=github&logoColor=E6E6FA" alt="All PRs" />
-  <img src="https://img.shields.io/github/issues-search/space-wizards/space-station-14?query=is%3Apr%20is%3Amerged%20author%3ATiwulovoe&label=MERGED&style=for-the-badge&labelColor=121320&color=7A6BB0&logo=git&logoColor=E6E6FA" alt="Merged PRs" />
-  <img src="https://img.shields.io/github/issues-search/space-wizards/space-station-14?query=is%3Apr%20is%3Aopen%20author%3ATiwulovoe&label=OPEN&style=for-the-badge&labelColor=121320&color=4B3894&logo=git&logoColor=E6E6FA" alt="Open PRs" />
+  <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FTiwulovoe%2FTiwulovoe%2Fmain%2Fassets%2Fpr-all.json&style=for-the-badge&labelColor=121320&logo=github&logoColor=E6E6FA" alt="All PRs" />
+  <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FTiwulovoe%2FTiwulovoe%2Fmain%2Fassets%2Fpr-merged.json&style=for-the-badge&labelColor=121320&logo=git&logoColor=E6E6FA" alt="Merged PRs" />
+  <img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FTiwulovoe%2FTiwulovoe%2Fmain%2Fassets%2Fpr-open.json&style=for-the-badge&labelColor=121320&logo=git&logoColor=E6E6FA" alt="Open PRs" />
 </p>
