@@ -76,11 +76,9 @@
     <rect x="1181" y="485" width="3" height="16"/>
   </g>
 
-  <text x="36" y="44" fill="#E6E6FA" font-family="Consolas, 'Courier New', monospace" font-size="14" letter-spacing="2">COMMUNITY // SS14</text>
   <rect class="b1" x="260" y="34" width="7" height="7" fill="#9370DB"/>
   <rect class="b2" x="276" y="34" width="7" height="7" fill="#9370DB"/>
   <rect class="b3" x="292" y="34" width="7" height="7" fill="#9370DB"/>
-  <text x="800" y="44" fill="#B8B5D6" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="1.5">C# LEVEL: 0.2</text>
 
   <text x="36" y="98" fill="#F0EEFF" font-family="Consolas, 'Courier New', monospace" font-size="36" font-weight="bold" letter-spacing="6">SS14 // C# R&amp;D</text>
   <text x="38" y="126" fill="#B59CFF" font-family="Consolas, 'Courier New', monospace" font-size="14" letter-spacing="2">&gt; BEGINNER · LEARNING C# &amp; .NET</text>
@@ -110,5 +108,4 @@
   <rect class="cur" x="1082" y="418" width="10" height="16" fill="#7A6BB0"/>
 
   <text x="36" y="492" fill="#9370DB" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="2">x x x</text>
-  <text x="840" y="492" fill="#B8B5D6" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="1.5">SS14 CONTRIBUTOR // C# &amp; .NET</text>
 </svg>
